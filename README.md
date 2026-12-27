@@ -74,15 +74,6 @@ Este es mi arsenal de herramientas y lenguajes, en constante evolución.
 
 ---
 
-### 📈 Estadísticas de GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=corzomax&show_icons=true&theme=radical" alt="Estadísticas de GitHub de Matías">
-  <br>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=corzomax&layout=compact&theme=radical" alt="Lenguajes más usados por Matías">
-</p>
----
-
 ### 📫 ¿Cómo contactarme?
 
 - 📧 **Email:** corzo.matias@gmail.com
